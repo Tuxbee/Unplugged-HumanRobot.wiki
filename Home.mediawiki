@@ -13,7 +13,7 @@ Demandez aux enfants de les ordonner.
 La réponse correcte est : 
 [[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/cereales-corrected.bmp]]
 
-'''Notez néanmoins que les 3 premières instructions peuvent être désordonnées'''
+'''Notez néanmoins que certaines instructions peuvent être désordonnées'''
 
 =Fais sortir ton coach du labyrinthe !=
 3 labyrinthes sont tracés au sol (par exemple avec du tape).
