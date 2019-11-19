@@ -12,3 +12,13 @@ Découper les instructions suivantes.
 Demandez aux enfants de les ordonner.
 La réponse correcte est : 
 [[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/cereales-corrected.bmp]]
+'''Notez néanmoins que les 3 premières instructions peuvent être désordonnées'''
+
+=Fais sortir ton coach du labyrinthe !=
+3 labyrinthes sont tracés au sol (par exemple avec du tape).
+==Labyrinthe 1==
+[[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/Labyrinthe1.svg]]
+==Labyrinthe 2==
+[[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/Labyrinthe2.svg]]
+==Labyrinthe 3==
+[[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/Labyrinthe3.svg]]
