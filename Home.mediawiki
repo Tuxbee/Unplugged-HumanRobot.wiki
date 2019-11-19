@@ -12,6 +12,7 @@ Découper les instructions suivantes.
 Demandez aux enfants de les ordonner.
 La réponse correcte est : 
 [[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/cereales-corrected.bmp]]
+
 '''Notez néanmoins que les 3 premières instructions peuvent être désordonnées'''
 
 =Fais sortir ton coach du labyrinthe !=
