@@ -16,8 +16,35 @@ La réponse correcte est :
 
 =Fais sortir ton coach du labyrinthe !=
 3 labyrinthes sont tracés au sol (par exemple avec du tape).
+Chacun des labyrinthes comporte une étoile imprimée.
+L'enfant doit donner une suite d'instruction pour que le coach parte du point initial pour arriver au point final en ramassant l'étoile imprimée lorsqu'il est sur cette case.
+Au départ le coach ne donne pas la liste des instructions aux enfants. Si l'enfant ne donne pas une instruction qui existe, le coach l'informe que la commande n'existe pas.
+Le coach peut ensuite distribuer les instructions possibles du labyrinthe et demander à son groupe de les ordonner.
+La liste des instructions possibles sont : 
+* Avance
+* Stop
+* Avance de x cases
+* Tourne à droite
+* Tourne à gauche
+* Tourne de x heures dans le sens des aiguilles d'une montre
+* Tourne de x heures dans le sens inverse des aiguilles d'une montre
+* Prendre pomme
+* Capteur : touche la pomme
+* Si + condition et fin de si
+* Répète x fois et fin de répétition
 ==Labyrinthe 1==
 [[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/Labyrinthe1.svg]]
+===Réponse===
+*Répète 5 fois
+**Avance de 1 case
+**Si touche la pomme
+***Prendre pomme
+**fin de si
+*fin de répétition
+===Instructions scratch===
+[[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/Labyrinthe1.bmp]]
+===Réponse scratch===
+[[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/Labyrinthe1-corrected.bmp]]
 ==Labyrinthe 2==
 [[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/Labyrinthe2.svg]]
 ==Labyrinthe 3==
