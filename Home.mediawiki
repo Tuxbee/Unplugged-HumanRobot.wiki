@@ -7,4 +7,4 @@ Globalement, la communication de base présente une suite d'instructions ordonn�
 #Fais sortir ton coach du labyrinthe !
 
 =Initiation à la pensée informatique=
-[[https://github.com/Tuxbee/DepositSale/blob/master/Wiki/ER/Contact.svg]]
+[[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/cereales.bmp]]
