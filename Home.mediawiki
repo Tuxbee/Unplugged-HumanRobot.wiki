@@ -11,3 +11,4 @@ Découper les instructions suivantes.
 [[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/cereales.bmp]]
 Demandez aux enfants de les ordonner.
 La réponse correcte est : 
+[[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/cereales-corrected.bmp]]
