@@ -28,7 +28,9 @@ La liste des instructions possibles sont :
 * Tourne à droite
 * Tourne à gauche
 * Tourne de x heures dans le sens des aiguilles d'une montre
+* Tourne de x degrés dans le sens des aiguilles d'une montre
 * Tourne de x heures dans le sens inverse des aiguilles d'une montre
+* Tourne de x degrés dans le sens inverse des aiguilles d'une montre
 * Prendre pomme
 * Capteur : touche la pomme
 * Si + condition et fin de si
