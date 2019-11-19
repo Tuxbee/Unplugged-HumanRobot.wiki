@@ -7,4 +7,7 @@ Globalement, la communication de base présente une suite d'instructions ordonn�
 #Fais sortir ton coach du labyrinthe !
 
 =Initiation à la pensée informatique=
+Découper les instructions suivantes.
 [[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/cereales.bmp]]
+Demandez aux enfants de les ordonner.
+La réponse correcte est : 
