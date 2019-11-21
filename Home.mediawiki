@@ -36,6 +36,8 @@ La liste des instructions possibles sont :
 * Capteur : touche l'étoile
 * Si + condition et fin de si
 * Répète x fois et fin de répétition
+===Étoile imprimée===
+[[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/star.svg]]
 ==Labyrinthe 1==
 [[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/Labyrinthe1.svg]]
 ===Réponse===
