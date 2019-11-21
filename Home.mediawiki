@@ -22,6 +22,7 @@ L'enfant doit donner une suite d'instruction pour que le coach parte du point in
 Au départ le coach ne donne pas la liste des instructions aux enfants. Si l'enfant ne donne pas une instruction qui existe, le coach l'informe que la commande n'existe pas.
 Le coach peut ensuite distribuer les instructions possibles du labyrinthe et demander à son groupe de les ordonner.
 La liste des instructions possibles sont : 
+* Reset pour revenir au départ
 * Avance
 * Stop
 * Avance de x cases
