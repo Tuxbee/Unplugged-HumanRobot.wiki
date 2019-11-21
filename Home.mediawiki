@@ -57,9 +57,9 @@ La liste des instructions possibles sont :
 *Tourne de 3 heures dans le sens des aiguilles d'une montre
 *Avance de 2 cases
 ===Instructions scratch===
-
+[[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/Labyrinthe2.bmp]]
 ===Réponse scratch===
-
+[[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/Labyrinthe2-corrected.bmp]]
 ==Labyrinthe 3==
 [[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/Labyrinthe3.svg]]
 ===Réponse===
@@ -70,6 +70,6 @@ La liste des instructions possibles sont :
 *Tourne de 3 heures dans le sens inverse des aiguilles d'une montre
 *Avance de 2 cases
 ===Instructions scratch===
-[[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/Labyrinthe2.bmp]]
+[[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/Labyrinthe3.bmp]]
 ===Réponse scratch===
-[[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/Labyrinthe2-corrected.bmp]]
+[[https://github.com/Tuxbee/Unplugged-HumanRobot/blob/master/images/Labyrinthe3-corrected.bmp]]
